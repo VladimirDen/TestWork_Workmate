@@ -1,0 +1,11 @@
+.vscode/
+env/
+.vs/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.pyproj
+*.sln
+*.csv
+report.txt
